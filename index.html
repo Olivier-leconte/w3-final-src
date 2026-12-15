@@ -11,7 +11,7 @@
       <div class="navbar bg-base-200 shadow-sm">
         <div class="flex-1">
           <a href="./index.html">
-            <img src="./src/assets/images/logo.svg" alt="Logo du jeu" class="h-10" />
+            <img src="./src/assets/images/silent_hill-icon.jpg" alt="Logo du jeu" class="h-10" />
           </a>
         </div>
 
@@ -37,12 +37,41 @@
     </header>
 
     <main class="grow">
-      <h1>Le jeu</h1>
-    </main>
+
+  <div
+    class="min-h-screen hero w-full bg-cover bg-center relative"
+    style="background-image: url('/src/assets/images/silent_hill_background_.jpg')"
+  >
+    <div class="hero-overlay"></div>
+    <div class="absolute bottom-0 inset-x-0 h-48 pointer-events-none bg-linear-to-t from-base-100 to-transparent"></div>
+    <div class="hero-content text-neutral-content text-center">
+      <div class="w-full max-w-md">
+        <h1 class="mb-5 text-5xl font-bold">Silent Hill 2</h1>
+        <p class="mb-5">In my restless dreams i see that town Silent Hill.</p>
+        <a href="./jeu.html" class="btn btn-neutral">Découvrir le jeu</a>
+      </div>
+    </div>
+  </div>
+
+  <section class="py-16 px-4 text-center">
+    <h2 class="text-3xl font-bold mb-10">Lancement</h2>
+
+    <p class="text-sm opacity-70">Date de sortie</p>
+    <p class="text-4xl font-bold mb-10">8 octobre 2024</p>
+
+    <p class="text-sm opacity-70 mb-4">Disponible sur</p>
+    <div class="flex justify-center gap-4">
+      <img src="./src/assets/images/PlayStation_App_Icon.jpg" alt="PlayStation" class="h-16" loading="lazy" />
+      <img src="./src/assets/images/Steam_icon_logo.svg" alt="Steam" class="h-16" loading="lazy" />
+      <img src="./src/assets/images/Xbox_app_logo.svg" alt="Xbox" class="h-16" loading="lazy" />
+    </div>
+  </section>
+
+</main>
 
     <footer class="footer footer-center bg-base-200 p-4 text-sm">
       <p>
-        Projet étudiant réalisé par Olivier Leclerc.<br />
+        Projet étudiant réalisé par Olivier Leclerc Leconte.<br />
         Techniques d'intégration multimédia, Collège Montmorency.<br />
         Non affilié aux titulaires des droits.
       </p>
