@@ -51,3 +51,13 @@ Idée de présentation : trois grands chiffres côte à côte, par exemple 2,5 M
 Ces chiffres changent avec le temps. Écris la date à côté (par exemple « décembre 2026 ») et cite la source dans ton README.
 
 Je peux te donner le code des trois chiffres si tu veux.
+
+
+POLICE
+
+jai besoin d'un font qui ressemble a silent hill
+import "@fontsource/cinzel/400.css"
+import "@fontsource/cinzel/700.css"
+h1, h2, h3 {
+  font-family: "Cinzel", serif;
+}

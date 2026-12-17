@@ -4,6 +4,8 @@ import "./contact.js"
 import "@google/model-viewer"
 import "./galerie.js"
 import "./son.js"
+import "@fontsource/cinzel/400.css"
+import "@fontsource/cinzel/700.css"
 
 
 
@@ -23,3 +25,5 @@ if (interrupteur) {
     }
   })
 }
+
+
