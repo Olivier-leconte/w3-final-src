@@ -1,5 +1,13 @@
+// EXPLICATION
+// - emailjs.init : on donne notre clé publique
+// - preventDefault : la page ne se recharge pas
+// - .catch : si l'envoi échoue, message rouge
+// - .finally : dans les deux cas, on réactive le bouton
+// - Le if vérifie que le formulaire existe (il est seulement sur la page Contact)
+
 import emailjs from "@emailjs/browser"
 import effet from "./assets/audio/notification.mp3"
+
 const formulaire = document.querySelector("#formulaire-contact")
 
 if (formulaire) {
@@ -28,8 +36,7 @@ if (formulaire) {
         formulaire.reset()
         new Audio(effet).play()
       })
-      .catch((erreur) => {
-        console.log(erreur)
+      .catch(() => {
         retour.className = "alert alert-error"
         retour.textContent = "Oups ! L'envoi a échoué. Veuillez réessayer plus tard."
       })
