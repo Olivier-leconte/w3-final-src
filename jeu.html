@@ -8,33 +8,44 @@
   </head>
   <body class="min-h-screen flex flex-col">
     <header>
-      <div class="navbar bg-base-200 shadow-sm">
-        <div class="flex-1">
-          <a href="./index.html">
-            <img src="./src/assets/images/logo.svg" alt="Logo du jeu" class="h-10" />
-          </a>
-        </div>
+  <div class="navbar bg-black/60 backdrop-blur-md border-b border-red-900/60 px-4">
 
-        <div class="flex-none flex items-center gap-2">
-          <ul class="menu menu-horizontal px-1">
-           <li><a href="./index.html">Accueil</a></li>
-<li><a href="./jeu.html" class="menu-active" aria-current="page">Le jeu</a></li>
-<li><a href="./contact.html">Contact</a></li>
-          </ul>
-
-          <input
-            type="checkbox"
-            value="light"
-            class="toggle theme-controller"
-            aria-label="Changer de thème"
-          />
-
-          <button id="btn-son" class="btn btn-ghost btn-circle" aria-pressed="false" aria-label="Activer le son">
-            🔇
-          </button>
-        </div>
+    <div class="navbar-start">
+      <div class="dropdown">
+        <div tabindex="0" role="button" class="btn btn-ghost lg:hidden" aria-label="Ouvrir le menu">☰</div>
+        <ul tabindex="0" class="menu menu-sm dropdown-content bg-base-100 rounded-box z-10 mt-3 w-52 p-2 shadow">
+          <li><a href="./index.html" class="menu-active" aria-current="page">Accueil</a></li>
+          <li><a href="./jeu.html">Le jeu</a></li>
+          <li><a href="./contact.html">Contact</a></li>
+        </ul>
       </div>
-    </header>
+     <a href="./index.html" aria-label="Accueil">
+  <model-viewer
+    src="./modele/mirroir.glb"
+    auto-rotate
+    disable-zoom
+    interaction-prompt="none"
+    class="w-14 h-14 pointer-events-none"
+    alt="Miroir de Silent Hill 2 en 3D">
+  </model-viewer>
+</a>
+    </div>
+
+    <div class="navbar-center hidden lg:flex">
+      <ul class="menu menu-horizontal px-1 gap-2">
+        <li><a href="./index.html" class="menu-active" aria-current="page">Accueil</a></li>
+        <li><a href="./jeu.html" class="menu-active" aria-current="page">Le jeu</a></li>
+        <li><a href="./contact.html">Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="navbar-end gap-2">
+      
+      <button id="btn-son" class="btn btn-ghost btn-circle" aria-pressed="false" aria-label="Activer le son">🔇</button>
+    </div>
+
+  </div>
+</header>
 
     <main class="grow">
       <h1>Le jeu</h1>

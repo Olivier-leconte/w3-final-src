@@ -8,58 +8,69 @@
   </head>
   <body class="min-h-screen flex flex-col">
     <header>
-      <div class="navbar bg-base-200 shadow-sm">
-        <div class="flex-1">
-          <a href="./index.html">
-            <img src="./src/assets/images/logo.svg" alt="Logo du jeu" class="h-10" />
-          </a>
-        </div>
+  <div class="navbar bg-black/60 backdrop-blur-md border-b border-red-900/60 px-4">
 
-        <div class="flex-none flex items-center gap-2">
-          <ul class="menu menu-horizontal px-1">
-          <li><a href="./index.html">Accueil</a></li>
+    <div class="navbar-start">
+      <div class="dropdown">
+        <div tabindex="0" role="button" class="btn btn-ghost lg:hidden" aria-label="Ouvrir le menu">☰</div>
+        <ul tabindex="0" class="menu menu-sm dropdown-content bg-base-100 rounded-box z-10 mt-3 w-52 p-2 shadow">
+          <li><a href="./index.html" class="menu-active" aria-current="page">Accueil</a></li>
+          <li><a href="./jeu.html">Le jeu</a></li>
+          <li><a href="./contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <a href="./index.html" class="ml-2">
+        <img src="./src/assets/images/silent_hill-icon.jpg" alt="Logo de Silent Hill 2" class="h-10" />
+      </a>
+    </div>
+
+    <div class="navbar-center hidden lg:flex">
+      <ul class="menu menu-horizontal px-1 gap-2">
+        <li><a href="./index.html">Accueil</a></li>
 <li><a href="./jeu.html">Le jeu</a></li>
 <li><a href="./contact.html" class="menu-active" aria-current="page">Contact</a></li>
-          </ul>
+      </ul>
+    </div>
 
-          <input
-            type="checkbox"
-            value="light"
-            class="toggle theme-controller"
-            aria-label="Changer de thème"
-          />
+    
 
-          <button id="btn-son" class="btn btn-ghost btn-circle" aria-pressed="false" aria-label="Activer le son">
-            🔇
-          </button>
-        </div>
-      </div>
-    </header>
+    <div class="navbar-end gap-2">
+ <input type="checkbox" value="rouge" class="toggle theme-controller" aria-label="Changer de thème" />
+      <button id="btn-son" class="btn btn-ghost btn-circle" aria-pressed="false" aria-label="Activer le son">🔇</button>
+    </div>
 
-    <main>
-      <form id="formulaire-contact" class="flex flex-col gap-4 max-w-xl">
+  </div>
+</header>
 
-  <label class="floating-label">
-    <span>Courriel</span>
-    <input type="email" name="courriel" placeholder="Courriel" class="input w-full" required>
-  </label>
+    <main class="grow flex flex-col justify-center relative isolate px-4 py-12">
+  <img src="./src/assets/images/silent_hill_background_.jpg" alt="" class="absolute inset-0 w-full h-full object-cover -z-10">
+  <div class="absolute inset-0 bg-black/40 -z-10"></div>
 
-  <label class="floating-label">
-    <span>Sujet</span>
-    <input type="text" name="sujet" placeholder="Sujet" class="input w-full" required>
-  </label>
+  <form id="formulaire-contact" class="flex flex-col gap-4 max-w-xl mx-auto w-full relative bg-black/50 backdrop-blur-sm border border-red-900/60 rounded-box p-8">
 
-  <label class="floating-label">
-    <span>Message</span>
-    <textarea name="message" placeholder="Message" class="textarea w-full" required></textarea>
-  </label>
+    <h1 class="text-3xl font-bold text-white text-center">Contact</h1>
+  
 
-  <button type="submit" class="btn btn-primary">Envoyer</button>
+    <label class="floating-label">
+      <span>Courriel</span>
+      <input type="email" name="courriel" placeholder="Courriel" class="input w-full bg-black/40 border-white/20" required>
+    </label>
 
-  <div id="retour-envoi" role="alert"></div>
-</form>
-     
-    </main>
+    <label class="floating-label">
+      <span>Sujet</span>
+      <input type="text" name="sujet" placeholder="Sujet" class="input w-full bg-black/40 border-white/20" required>
+    </label>
+
+    <label class="floating-label">
+      <span>Message</span>
+      <textarea name="message" placeholder="Message" class="textarea w-full bg-black/40 border-white/20" required></textarea>
+    </label>
+
+    <button type="submit" class="btn bg-red-900 border-red-800 text-white hover:bg-red-800">Envoyer</button>
+
+    <div id="retour-envoi" role="alert"></div>
+  </form>
+</main>
 
     <footer class="footer footer-center bg-base-200 p-4 text-sm">
       <p>
