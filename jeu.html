@@ -1,64 +1,237 @@
 <!doctype html>
-<html lang="fr" data-theme="dark">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Silent Hill | Jeu</title>
-  </head>
-  <body class="min-h-screen flex flex-col">
-    <header>
-  <div class="navbar bg-black/60 backdrop-blur-md border-b border-red-900/60 px-4">
+<html lang="fr" data-theme="light">
 
-    <div class="navbar-start">
-      <div class="dropdown">
-        <div tabindex="0" role="button" class="btn btn-ghost lg:hidden" aria-label="Ouvrir le menu">☰</div>
-        <ul tabindex="0" class="menu menu-sm dropdown-content bg-base-100 rounded-box z-10 mt-3 w-52 p-2 shadow">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Silent Hill | Jeu</title>
+</head>
+
+
+<body class="min-h-screen flex flex-col">
+  <header>
+    <div class="navbar bg-black/60 backdrop-blur-md border-b border-red-900/60 px-4">
+
+      <div class="navbar-start">
+        <div class="dropdown">
+          <div tabindex="0" role="button" class="btn btn-ghost lg:hidden" aria-label="Ouvrir le menu">☰</div>
+          <ul tabindex="0" class="menu menu-sm dropdown-content bg-base-100 rounded-box z-10 mt-3 w-52 p-2 shadow">
+            <li><a href="./index.html" class="menu-active" aria-current="page">Accueil</a></li>
+            <li><a href="./jeu.html">Le jeu</a></li>
+            <li><a href="./contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <a href="./index.html" aria-label="Accueil">
+          <model-viewer src="./modele/mirroir.glb" auto-rotate disable-zoom interaction-prompt="none"
+            class="w-14 h-14 pointer-events-none" alt="Miroir de Silent Hill 2 en 3D">
+          </model-viewer>
+        </a>
+      </div>
+
+      <div class="navbar-center hidden lg:flex">
+        <ul class="menu menu-horizontal px-1 gap-2">
           <li><a href="./index.html" class="menu-active" aria-current="page">Accueil</a></li>
-          <li><a href="./jeu.html">Le jeu</a></li>
+          <li><a href="./jeu.html" class="menu-active" aria-current="page">Le jeu</a></li>
           <li><a href="./contact.html">Contact</a></li>
         </ul>
       </div>
-     <a href="./index.html" aria-label="Accueil">
-  <model-viewer
-    src="./modele/mirroir.glb"
-    auto-rotate
-    disable-zoom
-    interaction-prompt="none"
-    class="w-14 h-14 pointer-events-none"
-    alt="Miroir de Silent Hill 2 en 3D">
-  </model-viewer>
-</a>
+
+      <div class="navbar-end gap-2">
+
+        <button id="btn-son" class="btn btn-ghost btn-circle" aria-pressed="false"
+          aria-label="Activer le son">🔇</button>
+      </div>
+
+    </div>
+  </header>
+
+    <main class="grow bg-black text-white">
+
+    <section class="relative isolate py-32 px-4 text-center bg-black overflow-hidden">
+      <img src="./src/assets/images/silent_hill_background_.jpg" alt=""
+        class="absolute inset-0 w-full h-full object-cover opacity-40 -z-10">
+      <div class="absolute inset-0 -z-10 bg-linear-to-b from-black via-transparent to-black"></div>
+      <div class="absolute bottom-0 inset-x-0 h-32 -z-10 pointer-events-none bg-linear-to-t from-black to-transparent"></div>
+
+      <div class="max-w-3xl mx-auto">
+        <p class="text-white">
+          Bienvenue dans Silent Hill 2, un jeu d'horreur psychologique qui vous plonge dans un monde sombre et
+          inquiétant. Voici James Sunderland, un homme tourmenté par la perte de sa femme disparue depuis 3 ans. Il se
+          rend dans la ville mystérieuse de Silent Hill à la recherche de réponses et de rédemption.
+        </p>
+      </div>
+    </section>
+
+    <section class=" py-16 text-center">
+      <span class="text-white text-6xl font-bold">Une Descente en </span>
+      <span class="text-red-800 text-6xl font-bold">Enfer</span>
+    </section>
+
+
+
+
+
+
+
+    <div class="hero-content flex-col lg:flex-row lg:justify-between w-full max-w-none p-12">
+      <img src="./src/assets/images/silent_hill_image_01.jpg" alt="James affronte une créature dans la brume"
+        class="max-w-2xl rounded-lg" />
+      <div class="flex flex-col gap-6 text-left max-w-xl">
+        <h3 class="text-4xl font-bold">La Brume <span class="text-red-800 text-4xl font-bold">Cache </span> Quelque Chose</h3>
+        <p>
+          Explorez les rues désertes, fouillez les immeubles abandonnés pour découvrir les secrets de cette ville
+          étrange.
+          Au fil de l'exploration, la ville change et se transforme, et l'angoisse monte à mesure que vous vous enfoncez 
+          dans ses profondeurs. Il faut avancer lentement, car la peur se cache dans chaque coin sombre.</p>
+      </div>
     </div>
 
-    <div class="navbar-center hidden lg:flex">
-      <ul class="menu menu-horizontal px-1 gap-2">
-        <li><a href="./index.html" class="menu-active" aria-current="page">Accueil</a></li>
-        <li><a href="./jeu.html" class="menu-active" aria-current="page">Le jeu</a></li>
-        <li><a href="./contact.html">Contact</a></li>
-      </ul>
+
+
+
+    <div class="hero-content flex-col lg:flex-row-reverse lg:justify-between w-full max-w-none p-12">
+      <img src="./src/assets/images/silent_hill_image_02.jpg" alt="James affronte une créature dans la brume"
+        class="max-w-2xl rounded-lg" />
+    <div class="flex flex-col gap-6 text-left max-w-xl">
+        <h3 class="text-4xl font-bold">Affrontez les <span class="text-red-800 text-4xl font-bold"> Horreurs</span> de Silent Hill</h3>
+        <p> Affrontez les horreurs de Silent Hill Les rues de Silent Hill ne sont pas vides. Des créatures difformes rôdent dans la brume et dans les couloirs
+          sombres, prêtes à surgir au moindre  faux pas. Chaque rencontre met vos nerfs à rude épreuve.
+          Armé d'un tuyau ou d'un fusil, c'est à vous de savoir quand vous battre ou fuir ce qui rend
+          chaque affrontement encore plus troublant.</p>
+      </div>
     </div>
 
-    <div class="navbar-end gap-2">
-      
-      <button id="btn-son" class="btn btn-ghost btn-circle" aria-pressed="false" aria-label="Activer le son">🔇</button>
+
+
+
+<div class="hero-content flex-col lg:flex-row lg:justify-between w-full max-w-none p-12">
+      <img src="./src/assets/images/silent_hill_image_03.jpg" alt="James affronte une créature dans la brume"
+        class="max-w-2xl rounded-lg" />
+      <div class="flex flex-col gap-6 text-left max-w-xl">
+        <h3 class="text-4xl font-bold">La Ville possède ses <span class="text-red-800 text-4xl font-bold">Gardiens</span> </h3> 
+        <p>
+          À Silent Hill, le danger avance parfois lentement, sans un bruit. C'est ce calme qui est le plus terrifiant.
+Le jeu mise sur l'attente et la tension plutôt que sur le choc. Vous apprendrez à écouter, à observer et à savoir quand faire demi-tour.
+      </div>
     </div>
 
+
+
+
+    
+
+
+
+<div id="galerie" class="grid grid-cols-3 gap-4 max-w-5xl mx-auto p-26">
+  <a
+    href="./galerie/silent_hill_hotel.jpeg"
+    data-pswp-width="1920"
+    data-pswp-height="1080"
+    target="_blank"
+  >
+    <img
+      src="./src/assets/images/silent_hill_hotel.jpeg"
+      alt="L'hotel de Silent Hill 2"
+      loading="lazy"
+      class="rounded-box"
+    />
+  </a>
+
+  <a
+    href="./galerie/silent_hill_foret.jpg"
+    data-pswp-width="1920"
+    data-pswp-height="1080"
+    target="_blank"
+  >
+    <img
+      src="./src/assets/images/silent_hill_foret.jpg"
+      alt="Forêt de Silent Hill 2"
+      loading="lazy"
+      class="rounded-box"
+    />
+  </a>
+
+  <a
+    href="./galerie/silent_hill_bureau.jpg"
+    data-pswp-width="1920"
+    data-pswp-height="1080"
+    target="_blank"
+  >
+    <img
+      src="./src/assets/images/silent_hill_bureau.jpg"
+      alt="Le bureau de Silent Hill 2"
+      loading="lazy"
+      class="rounded-box"
+    />
+  </a>
+
+  <a
+    href="./galerie/silent_hill_trous.jpeg"
+    data-pswp-width="1920"
+    data-pswp-height="1080"
+    target="_blank"
+  >
+    <img
+      src="./src/assets/images/silent_hill_trous.jpeg"
+      alt="Trous dans le sol de Silent Hill"
+      loading="lazy"
+      class="rounded-box"
+    />
+  </a>
+
+  <a
+    href="./galerie/silent_hill_chambre.jpeg"
+    data-pswp-width="1920"
+    data-pswp-height="1080"
+    target="_blank"
+  >
+    <img
+      src="./src/assets/images/silent_hill_chambre.jpeg"
+      alt="La chambre dans l'hotel de Silent Hill"
+      loading="lazy"
+      class="rounded-box"
+    />
+  </a>
+
+  <a
+    href="./galerie/silent_hill_appartement.jpg"
+    data-pswp-width="1920"
+    data-pswp-height="1080"
+    target="_blank"
+  >
+    <img
+      src="./src/assets/images/silent_hill_appartement.jpg"
+      alt="L'appartement dans la ville de Silent Hill"
+      loading="lazy"
+      class="rounded-box"
+    />
+  </a>
+</div>
+
+
+
+<section class="flex flex-col items-center gap-8 text-center p-12">
+  <h2 class="text-5xl font-bold">Contrôles</h2>
+
+  <div class="flex flex-col gap-4">
+    <p><kbd class="kbd">W</kbd> <kbd class="kbd">A</kbd> <kbd class="kbd">S</kbd> <kbd class="kbd">D</kbd> Se déplacer</p>
+    <p><kbd class="kbd">Shift</kbd> Courir</p>
+    <p><kbd class="kbd">E</kbd> Interagir</p>
   </div>
-</header>
+</section>
 
-    <main class="grow">
-      <h1>Le jeu</h1>
-    </main>
+  </main>
 
-    <footer class="footer footer-center bg-base-200 p-4 text-sm">
-      <p>
-        Projet étudiant réalisé par Olivier Leclerc Leconte.<br />
-        Techniques d'intégration multimédia, Collège Montmorency.<br />
-        Non affilié aux titulaires des droits.
-      </p>
-    </footer>
+  <footer class="footer footer-center bg-base-200 p-4 text-sm">
+    <p>
+      Projet étudiant réalisé par Olivier Leclerc Leconte.<br />
+      Techniques d'intégration multimédia, Collège Montmorency.<br />
+      Non affilié aux titulaires des droits.
+    </p>
+  </footer>
 
-    <script type="module" src="/src/main.js"></script>
-  </body>
+  <script type="module" src="/src/main.js"></script>
+</body>
+
 </html>

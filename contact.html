@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-theme="dark">
+<html lang="fr" data-theme="light">
   <head>
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
@@ -19,9 +19,16 @@
           <li><a href="./contact.html">Contact</a></li>
         </ul>
       </div>
-      <a href="./index.html" class="ml-2">
-        <img src="./src/assets/images/silent_hill-icon.jpg" alt="Logo de Silent Hill 2" class="h-10" />
-      </a>
+      <a href="./index.html" aria-label="Accueil">
+  <model-viewer
+    src="./modele/mirroir.glb"
+    auto-rotate
+    disable-zoom
+    interaction-prompt="none"
+    class="w-14 h-14 pointer-events-none"
+    alt="Miroir de Silent Hill 2 en 3D">
+  </model-viewer>
+</a>
     </div>
 
     <div class="navbar-center hidden lg:flex">
@@ -37,13 +44,15 @@
     <div class="navbar-end gap-2">
  <input type="checkbox" value="rouge" class="toggle theme-controller" aria-label="Changer de thème" />
       <button id="btn-son" class="btn btn-ghost btn-circle" aria-pressed="false" aria-label="Activer le son">🔇</button>
+      
     </div>
 
   </div>
 </header>
 
-    <main class="grow flex flex-col justify-center relative isolate px-4 py-12">
+    <main class="grow flex flex-col justify-center relative isolate px-4 py-12 bg-black text-white">
   <img src="./src/assets/images/silent_hill_background_.jpg" alt="" class="absolute inset-0 w-full h-full object-cover -z-10">
+    <div class="absolute bottom-0 inset-x-0 h-48 pointer-events-none bg-linear-to-t from-base-100 to-transparent"></div>
   <div class="absolute inset-0 bg-black/40 -z-10"></div>
 
   <form id="formulaire-contact" class="flex flex-col gap-4 max-w-xl mx-auto w-full relative bg-black/50 backdrop-blur-sm border border-red-900/60 rounded-box p-8">
