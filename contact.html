@@ -36,13 +36,34 @@
       </div>
     </header>
 
-    <main class="grow">
-      <h1>Le jeu</h1>
+    <main>
+      <form id="formulaire-contact" class="flex flex-col gap-4 max-w-xl">
+
+  <label class="floating-label">
+    <span>Courriel</span>
+    <input type="email" name="courriel" placeholder="Courriel" class="input w-full" required>
+  </label>
+
+  <label class="floating-label">
+    <span>Sujet</span>
+    <input type="text" name="sujet" placeholder="Sujet" class="input w-full" required>
+  </label>
+
+  <label class="floating-label">
+    <span>Message</span>
+    <textarea name="message" placeholder="Message" class="textarea w-full" required></textarea>
+  </label>
+
+  <button type="submit" class="btn btn-primary">Envoyer</button>
+
+  <div id="retour-envoi" role="alert"></div>
+</form>
+     
     </main>
 
     <footer class="footer footer-center bg-base-200 p-4 text-sm">
       <p>
-        Projet étudiant réalisé par Olivier Leclerc.<br />
+        Projet étudiant réalisé par Olivier Leclerc Leconte.<br />
         Techniques d'intégration multimédia, Collège Montmorency.<br />
         Non affilié aux titulaires des droits.
       </p>
